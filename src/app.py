@@ -77,6 +77,14 @@ activities = {
     }
 }
 
+# Time-sensitive activity added per issue #6
+activities["GitHub Skills"] = {
+    "description": "Hands-on GitHub collaboration workshops and certifications",
+    "schedule": "One-time special workshop — see announcements",
+    "max_participants": 25,
+    "participants": []
+}
+
 
 @app.get("/")
 def root():
